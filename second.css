@@ -1,0 +1,35 @@
+/* Minimal custom styling */
+body {
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background-color: black !important;
+}
+
+.bg-cover {
+  background-size: cover;
+  background-position: center;
+}
+
+.object-fit-cover {
+  object-fit: cover;
+}
+
+video {
+  z-index: 0;
+}
+
+section {
+  position: relative;
+  overflow: hidden;
+}
+
+button {
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: white;
+  color: black;
+}
